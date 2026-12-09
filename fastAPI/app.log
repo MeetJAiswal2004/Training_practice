@@ -1,0 +1,9 @@
+2026-12-09 15:09:43,179 | INFO | tester | Home endpoint accessed
+2026-12-09 15:10:44,311 | INFO | tester | User created: user_id=2
+2026-12-09 15:10:58,173 | INFO | tester | User created: user_id=1
+2026-12-09 15:11:08,522 | INFO | tester | User created: user_id=3
+2026-12-09 15:11:34,313 | INFO | tester | Fetched all users: count=3
+2026-12-09 15:11:46,509 | INFO | tester | Fetched user: user_id=2
+2026-12-09 15:13:53,608 | INFO | tester | User updated (PUT): user_id=3
+2026-12-09 15:14:13,682 | INFO | tester | User deleted: user_id=2
+2026-12-09 15:14:40,059 | INFO | tester | User patched (PATCH): user_id=7 fields=['name', 'age', 'city', 'is_salaried']
